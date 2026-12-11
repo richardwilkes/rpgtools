@@ -15,7 +15,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/richardwilkes/toolbox/v2/xrand"
+	"github.com/richardwilkes/toolbox/v3/xrand"
 )
 
 // weightedStep pairs a step (for SimpleNamer, a whole name) with the cumulative weight through it, the form

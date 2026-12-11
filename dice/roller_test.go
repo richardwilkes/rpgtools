@@ -19,8 +19,8 @@ import (
 	"time"
 
 	"github.com/richardwilkes/rpgtools/dice"
-	"github.com/richardwilkes/toolbox/v2/check"
-	"github.com/richardwilkes/toolbox/v2/xrand"
+	"github.com/richardwilkes/toolbox/v3/check"
+	"github.com/richardwilkes/toolbox/v3/xrand"
 )
 
 func newRoller(c check.Checker, rnd xrand.Randomizer, gurpsFormat, extraDiceFromModifiers bool) *dice.Roller {

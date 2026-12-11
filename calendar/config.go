@@ -16,7 +16,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/richardwilkes/toolbox/v2/errs"
+	"github.com/richardwilkes/toolbox/v3/errs"
 )
 
 // maxDaysPerYear bounds the days in the longest year: the sum of every month's Days plus a leap day. With years

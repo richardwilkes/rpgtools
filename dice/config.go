@@ -13,9 +13,9 @@ import (
 	"math"
 	"sync"
 
-	"github.com/richardwilkes/toolbox/v2/errs"
-	"github.com/richardwilkes/toolbox/v2/xrand"
-	"github.com/richardwilkes/toolbox/v2/xreflect"
+	"github.com/richardwilkes/toolbox/v3/errs"
+	"github.com/richardwilkes/toolbox/v3/xrand"
+	"github.com/richardwilkes/toolbox/v3/xreflect"
 )
 
 // maxFieldValue is the largest value permitted for any of a Config's Max* fields. It sits one below math.MaxInt so that

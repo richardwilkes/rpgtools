@@ -12,7 +12,7 @@ package calendar
 import (
 	"testing"
 
-	"github.com/richardwilkes/toolbox/v2/check"
+	"github.com/richardwilkes/toolbox/v3/check"
 )
 
 func TestLeapYearSince(t *testing.T) {

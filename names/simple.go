@@ -14,7 +14,7 @@ import (
 	"maps"
 	"strings"
 
-	"github.com/richardwilkes/toolbox/v2/xrand"
+	"github.com/richardwilkes/toolbox/v3/xrand"
 )
 
 var _ Namer = &SimpleNamer{}

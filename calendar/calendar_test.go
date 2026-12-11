@@ -17,7 +17,7 @@ import (
 	"testing"
 
 	"github.com/richardwilkes/rpgtools/calendar"
-	"github.com/richardwilkes/toolbox/v2/check"
+	"github.com/richardwilkes/toolbox/v3/check"
 )
 
 func TestDateSeason(t *testing.T) {

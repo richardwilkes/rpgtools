@@ -16,8 +16,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/richardwilkes/toolbox/v2/errs"
-	"github.com/richardwilkes/toolbox/v2/xos"
+	"github.com/richardwilkes/toolbox/v3/errs"
+	"github.com/richardwilkes/toolbox/v3/xos"
 )
 
 // MustLoadFromReader loads a name set as LoadFromReader does, but any error terminates the process, so it is intended

@@ -17,8 +17,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/richardwilkes/toolbox/v2/xrand"
-	"github.com/richardwilkes/toolbox/v2/xstrings"
+	"github.com/richardwilkes/toolbox/v3/xrand"
+	"github.com/richardwilkes/toolbox/v3/xstrings"
 )
 
 // maxWeight caps an individual name or transition weight, so the int64 cumulative totals cannot overflow no matter how

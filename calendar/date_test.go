@@ -18,8 +18,8 @@ import (
 	"unicode/utf8"
 
 	"github.com/richardwilkes/rpgtools/calendar"
-	"github.com/richardwilkes/toolbox/v2/check"
-	"gopkg.in/yaml.v3"
+	"github.com/richardwilkes/toolbox/v3/check"
+	"go.yaml.in/yaml/v3"
 )
 
 func TestNewDate(t *testing.T) {

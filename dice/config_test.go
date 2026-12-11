@@ -14,7 +14,7 @@ import (
 	"testing"
 
 	"github.com/richardwilkes/rpgtools/dice"
-	"github.com/richardwilkes/toolbox/v2/check"
+	"github.com/richardwilkes/toolbox/v3/check"
 )
 
 func TestConfig(t *testing.T) {

@@ -14,7 +14,7 @@ import (
 	"testing"
 
 	"github.com/richardwilkes/rpgtools/names/namesets/american"
-	"github.com/richardwilkes/toolbox/v2/check"
+	"github.com/richardwilkes/toolbox/v3/check"
 )
 
 func TestNameSetsReturnIndependentEqualCopies(t *testing.T) {

@@ -15,8 +15,8 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/richardwilkes/toolbox/v2/check"
-	"github.com/richardwilkes/toolbox/v2/xrand"
+	"github.com/richardwilkes/toolbox/v3/check"
+	"github.com/richardwilkes/toolbox/v3/xrand"
 )
 
 // constRand is a Randomizer whose Intn always returns the same value, clamped to a valid index.

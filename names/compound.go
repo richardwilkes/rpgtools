@@ -12,8 +12,8 @@ package names
 import (
 	"strings"
 
-	"github.com/richardwilkes/toolbox/v2/xrand"
-	"github.com/richardwilkes/toolbox/v2/xreflect"
+	"github.com/richardwilkes/toolbox/v3/xrand"
+	"github.com/richardwilkes/toolbox/v3/xreflect"
 )
 
 var _ Namer = &CompoundNamer{}

@@ -17,7 +17,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/richardwilkes/toolbox/v2/errs"
+	"github.com/richardwilkes/toolbox/v3/errs"
 )
 
 // Dice holds the basic dice information.

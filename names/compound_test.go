@@ -12,8 +12,8 @@ package names
 import (
 	"testing"
 
-	"github.com/richardwilkes/toolbox/v2/check"
-	"github.com/richardwilkes/toolbox/v2/xrand"
+	"github.com/richardwilkes/toolbox/v3/check"
+	"github.com/richardwilkes/toolbox/v3/xrand"
 )
 
 // fixedNamer is a Namer that always returns the same text, making compound output deterministic.
